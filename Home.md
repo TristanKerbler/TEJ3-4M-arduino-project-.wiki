@@ -11,7 +11,7 @@ Step 2: gather parts needed for traffic light
 Sacha and I gathered the parts from our box
 In total we needed: a breadboard, red yellow and green LED’s, connecting wires, one 10k ohm resistor, one push button switch, six 220 ohm resistors.
 
-![IMG_4988](https://user-images.githubusercontent.com/131679783/234016700-8ae0545c-8a35-4141-84bf-17e8006571a7.jpeg)
+![IMG_4991](https://user-images.githubusercontent.com/131679783/234017341-2fbd5b61-1bcd-49d2-bef2-0997d4a19344.jpeg)
  
 Step 3: put together traffic light with parts gathered
 Sacha and I took turns attaching parts to the arduino from the tutorial 
