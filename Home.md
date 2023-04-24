@@ -1,21 +1,27 @@
-Welcome to the TEJ3-4M-arduino-project- wiki!
 
-Tristan And Sacha’s Arduino Traffic Light
+**Tristan And Sacha’s Arduino Traffic Light:**
+
+
 Step 1: unpack arduino and pull up tutorial
 Sacha grabbed our arduino because I am to short
 
+![IMG_4987](https://user-images.githubusercontent.com/131679783/234016070-ecf63d51-17f2-42c3-bf3e-70c2522dfe6a.jpeg)
   
 Step 2: gather parts needed for traffic light
 Sacha and I gathered the parts from our box
- 
 In total we needed: a breadboard, red yellow and green LED’s, connecting wires, one 10k ohm resistor, one push button switch, six 220 ohm resistors.
- 
 
+![IMG_4988](https://user-images.githubusercontent.com/131679783/234016700-8ae0545c-8a35-4141-84bf-17e8006571a7.jpeg)
+ 
 Step 3: put together traffic light with parts gathered
 Sacha and I took turns attaching parts to the arduino from the tutorial 
 
+![IMG_4989](https://user-images.githubusercontent.com/131679783/234017171-22986f27-606f-4fc1-b2bd-b0664d8754c0.jpeg)
+
 Step 4: use provided code program the arduino 
 Sacha used the school computer to transfer the code to the arduino through the arduino app
+
+![IMG_4991 Small](https://user-images.githubusercontent.com/131679783/234016966-f3755b3a-0b34-4040-aa38-18b67896da0f.png)
 
 Step 5: run the code 
 Our code wouldn't run so we messed around with it for a while 
