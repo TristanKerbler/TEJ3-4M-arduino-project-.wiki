@@ -21,7 +21,7 @@ Sacha and I took turns attaching parts to the arduino from the tutorial
 Step 4: use provided code program the arduino 
 Sacha used the school computer to transfer the code to the arduino through the arduino app
 
-![IMG_4991](https://user-images.githubusercontent.com/131679783/234017506-7e36442c-b81a-4d08-82ce-e6cdfb6d22d3.jpeg)
+![IMG_4991 Small](https://user-images.githubusercontent.com/131679783/234017938-3f3fdda9-4b6c-4e43-8533-10087f33c9e6.png)
 
 Step 5: run the code 
 Our code wouldn't run so we messed around with it for a while 
