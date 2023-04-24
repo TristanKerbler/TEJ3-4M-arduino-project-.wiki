@@ -14,7 +14,7 @@ Sacha and I gathered the parts from our box
 In total we needed: a breadboard, red yellow and green LED’s, connecting wires, one 10k ohm resistor, one push button switch, six 220 ohm resistors.
 
 
-
+![IMG_4988 Small](https://user-images.githubusercontent.com/131679783/234019841-3cb5cfd6-9ebb-4f04-97d0-4d22914fa195.png)
  
 
 Step 3: put together traffic light with parts gathered
