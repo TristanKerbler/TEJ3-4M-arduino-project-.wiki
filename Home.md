@@ -77,6 +77,12 @@ void changeLights(){
     delay(3000);
 }
 
+````
+**Tue April 25 **
 
+Sacha and I rewired the arduino because of the trouble we were having, in the end it started to work but was missing a delay 
+so we will fix it 
+
+**Step 6**
 
 
