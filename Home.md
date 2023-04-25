@@ -96,7 +96,7 @@ its funny because we thought we messed it up but it turns out that both yellow a
 
 **Step 6:** add button 
 
-after setting up the board we added a button to turn our system on and off 
+after setting up the board we added a button to turn our system on and off, this consisted of adding a 10K resistor, a button and wiring it all into our board 
 
 
 ![IMG_5040](https://user-images.githubusercontent.com/131679783/234299305-b0e92a38-07ea-4252-896a-fbb61246de81.jpeg)
@@ -104,8 +104,18 @@ after setting up the board we added a button to turn our system on and off
 
 **code for system;**
 
-``
-
+````
+void loop() {
+    if (digitalRead(button) == HIGH){
+        delay(15); // software debounce
+        if (digitalRead(button) == HIGH) {
+            // if the switch is HIGH, ie. pushed down - change the lights!
+            changeLights();
+            delay(15000); // wait for 15 seconds
+        }
+    }
+}
+````
 
 
 
