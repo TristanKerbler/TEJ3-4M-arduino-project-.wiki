@@ -18,14 +18,14 @@ In total we needed: a breadboard, red yellow and green LED’s, connecting wires
  
 
 **Step 3:** put together traffic light with parts gathered
-Sacha and I took turns attaching parts to the arduino from the tutorial 
+Sacha and I took turns attaching parts to the arduino from the tutoria.
 
 
 ![IMG_4989](https://user-images.githubusercontent.com/131679783/234017171-22986f27-606f-4fc1-b2bd-b0664d8754c0.jpeg)
 
 
 **Step 4:** use provided code program the arduino 
-Sacha used the school computer to transfer the code to the arduino through the arduino app
+Sacha used the school computer to transfer the code to the arduino through the arduino app.
 
 
 ![IMG_4991](https://user-images.githubusercontent.com/131679783/234017341-2fbd5b61-1bcd-49d2-bef2-0997d4a19344.jpeg)
@@ -34,7 +34,7 @@ Sacha used the school computer to transfer the code to the arduino through the a
 **Step 5:** run the code 
 Our code wouldn't run so we messed around with it for a while 
 There was some unicode in the code on the website. Basically there were spaces in the code we had to remove.
-Unfortunately that wasn't the only problem 
+Unfortunately that wasn't the only problem.
 
 
 **Code for Arduino traffic light **
@@ -80,13 +80,37 @@ void changeLights(){
 ````
 **Tue April 25 **
 
-Sacha and I rewired the arduino because of the trouble we were having, in the end it started to work but was missing a delay 
-so we will fix it 
+**Extra step**
+
+Sacha and I rewired the arduino because of the trouble we were having, in the end it started to work but was missing a delay and both the red and yellow light interlaced 
+so we will fix i.
+
+**Update**
+
+we put back the original code and it works now.
+its funny because we thought we messed it up but it turns out that both yellow and red are supposed to turn on at the same time when transitioning from red to green 
 
 
 ![IMG_5038](https://user-images.githubusercontent.com/131679783/234294381-72949689-4240-42a3-8016-4e3dface08e8.jpeg)
 
 
-**Step 6**
+**Step 6:** add button 
+
+after setting up the board we added a button to turn our system on and off 
+
+
+![IMG_5040](https://user-images.githubusercontent.com/131679783/234299305-b0e92a38-07ea-4252-896a-fbb61246de81.jpeg)
+
+
+**code for system;**
+
+``
+
+
+
+
+
+
+
 
 
