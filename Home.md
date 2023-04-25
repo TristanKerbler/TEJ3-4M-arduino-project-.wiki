@@ -83,6 +83,10 @@ void changeLights(){
 Sacha and I rewired the arduino because of the trouble we were having, in the end it started to work but was missing a delay 
 so we will fix it 
 
+
+![IMG_5038](https://user-images.githubusercontent.com/131679783/234294381-72949689-4240-42a3-8016-4e3dface08e8.jpeg)
+
+
 **Step 6**
 
 
