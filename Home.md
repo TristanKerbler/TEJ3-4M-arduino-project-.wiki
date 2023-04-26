@@ -156,7 +156,7 @@ delay(2000);}
 **Step 7:** the buzzer 
 
 Today Sacha and I added a buzzer to our system that turns on when the green light is enabled 
-I decided to see if i could use my minimal knowledge of breadboards and circuits to make itr work and it did! I wired a yellow jumper cable before the resistor to take power from when the green light is enabled, I then ran it over to 13,J socket when i put the buzzer crossing from 13,G to 16,G I then ran a jumper from 16,J back to Ground on the arduino 
+I decided to see if i could use my minimal knowledge of breadboards and circuits to make it work and it did! I wired a yellow jumper cable before the resistor to take power from when the green light is enabled, I then ran it over to 13,J socket when i put the buzzer crossing from 13,G to 16,G I then ran a jumper from 16,J back to Ground on the arduino. 
 
 ![IMG_5053](https://user-images.githubusercontent.com/131679783/234606046-3e784318-5761-4dbb-8c7a-017751957706.jpeg)
 
