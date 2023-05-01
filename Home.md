@@ -160,6 +160,18 @@ I decided to see if i could use my minimal knowledge of breadboards and circuits
 
 ![IMG_5053](https://user-images.githubusercontent.com/131679783/234606046-3e784318-5761-4dbb-8c7a-017751957706.jpeg)
 
+**Monday May 1**
+
+**Step 7:** the sequel of the buzzer: the buzzed 
+
+Sacha and I wanted to know if our wiring worked and Mr Wang said we should be able to make it beep and such, meaning we have to connect it to our code. 
+
+Sacha and I have had many struggles connecting it to pin 11 and actually getting our arduino to recognise it.
+
+Our problem for today is that the buzzer code messes up the button code and vice versa 
+
+
+
 
 
 
