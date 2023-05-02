@@ -170,6 +170,20 @@ Sacha and I have had many struggles connecting it to pin 11 and actually getting
 
 Our problem for today is that the buzzer code messes up the button code and vice versa 
 
+**Tuesday May 2**
+
+the buzzer finally works! (with code) today Sacha and I rewired the buzzer and button, we also fixed our code by getting rid of some random button delay
+
+**this source helped us understand the button a little better:**
+
+https://roboticsbackend.com/arduino-push-button-tutorial/#:~:text=Plug%20the%20push%20button%20in,right%20legs%20are%20connected%20together.
+
+**Step 8:** Add buzzer weeooowewooo noise
+
+Sacha made a new strand of code that turns the buzzer on and off to make a cross guard noise!
+the problem is that the new buzzing code is not a loop and stops turning off and on after about 4 seconds so we will fix our problem next class 
+ 
+
 
 
 
