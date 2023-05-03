@@ -181,7 +181,22 @@ https://roboticsbackend.com/arduino-push-button-tutorial/#:~:text=Plug%20the%20p
 **Step 8:** Add buzzer weeooowewooo noise
 
 Sacha made a new strand of code that turns the buzzer on and off to make a cross guard noise!
-the problem is that the new buzzing code is not a loop and stops turning off and on after about 4 seconds so we will fix our problem next class 
+the problem is that the new buzzing code is not a loop and stops turning off and on after about 4 seconds so we will fix our problem next class.
+
+**Wednesday May 3**
+
+Still working on looping the buzzer on and off sound 
+
+While Sacha is working on the code for that while I work of **Step 9:** Connect LCD screen 
+
+At first the LCD screen isnt working because i was missing a piece but then I found a tutorial that included all the parts we already have
+here it is: 
+
+https://howtomechatronics.com/tutorials/arduino/lcd-tutorial/
+
+![IMG_0179](https://user-images.githubusercontent.com/131679783/235935200-0f939679-f8c5-46ea-8c9a-7a2daf1775da.jpeg)
+
+ 
  
 
 
