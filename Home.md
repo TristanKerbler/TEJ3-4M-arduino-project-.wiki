@@ -196,8 +196,17 @@ https://howtomechatronics.com/tutorials/arduino/lcd-tutorial/
 
 ![IMG_0179](https://user-images.githubusercontent.com/131679783/235935200-0f939679-f8c5-46ea-8c9a-7a2daf1775da.jpeg)
 
+I was able to connect the LCD screen and it turns on! Next all we need to do is add the code for it.
+
+Here is a visual of the arduino with LCD attached 
+
  
- 
+![IMG_0179 2](https://github.com/TristanKerbler/TEJ3-4M-arduino-project-/assets/131679783/7f5e52ff-e54c-458d-b50a-452b5d43667d)
+
+
+ **Tuesday May 9 **
+
+the buzzer beeping works and the LCD turns on, unfortunately we didn't have enough time to code the LCD but at leased the circuit works 
 
 
 
