@@ -198,10 +198,6 @@ https://howtomechatronics.com/tutorials/arduino/lcd-tutorial/
 
 I was able to connect the LCD screen and it turns on! Next all we need to do is add the code for it.
 
-Here is a visual of the arduino with LCD attached 
-
- 
-![IMG_0179 2](https://github.com/TristanKerbler/TEJ3-4M-arduino-project-/assets/131679783/7f5e52ff-e54c-458d-b50a-452b5d43667d)
 
 
  **Tuesday May 9 **
