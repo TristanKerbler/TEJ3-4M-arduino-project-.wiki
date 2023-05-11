@@ -204,6 +204,12 @@ I was able to connect the LCD screen and it turns on! Next all we need to do is 
 
 the buzzer beeping works and the LCD turns on, unfortunately we didn't have enough time to code the LCD but at leased the circuit works 
 
+**Thursday May 11**
+
+We are finished the assignment so here is a finished copy of all of our code:
+
+````
+
 
 
 
